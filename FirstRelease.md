@@ -1,6 +1,9 @@
-TOS: hdmtOS_3.10.0.0
-EVG: evg5040502-tos31000
-Prime: prime_v8.02.02-evg5040502-tos31000
+TOS: hdmtOS_3.10.0.0
+
+EVG: evg5040502-tos31000
+
+Prime: prime_v8.02.02-evg5040502-tos31000
+
 Milestone: ddg221803
 # Resolved Issues
 | Title | Type | Link | Owner |
@@ -9,7 +12,7 @@ Milestone: ddg221803
 | hey| bug documentation | https://github.com/ddgclient/hell1/issues/1 | |
 
 # Documentations
-[AnalogFuncCaptureCtv_6_6_6_6_6](FirstRelease/AnalogFuncCaptureCtv_6_6_6_6_6)
+[AnalogFuncCaptureCtv_6_6_6_6_6](AnalogFuncCaptureCtv_6_6_6_6_6)
 
 [ArrayHRY_6_6_6_6_6](FirstRelease/ArrayHRY_6_6_6_6_6)
 
