@@ -1,6 +1,8 @@
 Welcome to TGL Prime POC Wiki
 
 # Releases
+[FirstRelease](FirstRelease)
+
 [testBranch](testBranch)
 
 [main](main)
