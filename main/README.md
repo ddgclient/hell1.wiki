@@ -1,12 +1,20 @@
-# TGL Prime Pilot Code Base
+# Introduction 
+TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
 
-TOS: hdmtOS_3.10.0.0_Release <br />
-EVG: evg5040502-tos31000 <br />
-Prime: prime_v8.02.02-evg5040502-tos31000 <br />
- <br />Notes: <br />
-* Compile Prime user code by double-clicking on .\CompileAll.cmd (requires Visual Studio 2019) <br />
-* Run unit tests by double-clicking on .\RunUnitTests.cmd (requires Visual Studio 2019) <br />
-<br />  
-* This code uses SharedStorage to access GSDS (no more EvergreenService)<br />
-* It requires the Testprogram .env contain - ROUTE_GSDS_TO_PRIME = "TRUE";  <br />
-<br /> <br />
+# Getting Started
+TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
+1.	Installation process
+2.	Software dependencies
+3.	Latest releases
+4.	API references
+
+# Build and Test
+TODO: Describe and show how to build your code and run the tests. 
+
+# Contribute
+TODO: Explain how other users and developers can contribute to make your code better. 
+
+If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
+- [ASP.NET Core](https://github.com/aspnet/Home)
+- [Visual Studio Code](https://github.com/Microsoft/vscode)
+- [Chakra Core](https://github.com/Microsoft/ChakraCore)
