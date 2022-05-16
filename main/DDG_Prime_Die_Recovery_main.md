@@ -29,7 +29,7 @@
 
 ### TestProgram Overview  
 
-![TestProgram Flow](images/dierecovery_tpflow1.png)
+![TestProgram Flow](images/dierecovery_tpflow1.png?raw=true)
 
 
 ### TestProgram Instance details  
