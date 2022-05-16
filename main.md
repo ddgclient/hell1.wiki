@@ -9,5 +9,3 @@ Milestone: ddg221803
 | hey| bug, documentation | https://github.com/ddgclient/hell1/issues/1 | |
 
 # Documentations
-[DDG_Prime_Die_Recovery_main](DDG_Prime_Die_Recovery_main)
-
