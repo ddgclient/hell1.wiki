@@ -30,7 +30,7 @@
 ### TestProgram Overview  
 
 ![TestProgram Flow][[images/dierecovery_tpflow1.png]]
-<figure><img src="images/dierecovery_tpflow1.png"></figure>
+<figure><img src="images/dierecovery_tpflow1.png"><figcaption>image caption</figcaption></figure>
 
 ### TestProgram Instance details  
 
