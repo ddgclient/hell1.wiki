@@ -276,7 +276,7 @@ Example Ituff logging (error while executing):
 ### 7.1. Example Flow/Instances   
 
 **Example Flow:**  
-![SimpleFlow](images/dfxtuner_tpflow2.png)
+![SimpleFlow][[images/dfxtuner_tpflow2.png]]
 
 **Example Instances**:
 ```perl

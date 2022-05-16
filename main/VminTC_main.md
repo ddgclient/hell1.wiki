@@ -5,11 +5,11 @@ Revision 3/10/2022
 VminTC is an extension over PRIME VminSearch that enables additional configurations and integration with DDG DieRecovery and VminForwarding services.
 The TestClass supports three main modes: Functional, SingleVmin and MultiVmin. SingleVmin supports Vmin searching a single DPS/FIVR/DLVR rail, MultiVmin supports multiple DPS/FIVR/DLVR pins search (requires DieRecovery configuration) and Functional executes single point (static voltage) condition.
 ## Simple Search 
-![Simple Search](images/vmintc_simple_search.png)
+![Simple Search][[images/vmintc_simple_search.png]]
 ## Incremental Search
-![Incremental](images/vmintc_incremental.png)
+![Incremental][[images/vmintc_incremental.png]]
 ## Multi-IP Incremental Search
-![Multi Ip Incremental](images/vmintc_multi_ip_incremental.png)
+![Multi Ip Incremental][[images/vmintc_multi_ip_incremental.png]]
 # Methodology
 VminSearch Test Method from PRIME provides the basic infrastructure for test execution. Please refer to Prime Test Method Specification. 
 # Parameters

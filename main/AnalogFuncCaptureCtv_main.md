@@ -92,11 +92,11 @@ Test AnalogFuncCaptureCtv DTS_X_DTSTRIM_E_BEGIN_X_DTSTEMP_X_X_X_1
 
 ## Input csv Example
 ### Simple decode
-![Simple decode](images/simple_decode.jpg)
+![Simple decode][[images/simple_decode.jpg]]
 ### Decode with Math functions and ";" delimiter to support it
 #### CSV format
-![Simple decode](images/math_sharedStorage_decode.jpg)
+![Simple decode][[images/math_sharedStorage_decode.jpg]]
 #### TXT format
-![Simple decode](images/math_sharedStorage_decode_txt.jpg)
+![Simple decode][[images/math_sharedStorage_decode_txt.jpg]]
 ## Ituff printing
-![ituff print](images/Ituff_info.jpg)
+![ituff print][[images/Ituff_info.jpg]]

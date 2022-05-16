@@ -16,7 +16,7 @@ Levels test condition.
 Timings test condition.
 ## CtvCapturePins
 Comma-separated list of pins to capture CTV data. If more than one pin is being used, all data is going be concatenated one vector at the time.<br>
-![Indexes](images/simplectv_indexes.png)
+![Indexes][[images/simplectv_indexes.png]]
 ## Registers
 Command-line parameter. Define any number of register using bits ranges or list of indexes.<br>
 Registers = "--registers reg1:11-0 reg2:12,13,14"

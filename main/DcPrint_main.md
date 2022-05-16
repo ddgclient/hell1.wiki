@@ -13,7 +13,7 @@ https://dev.azure.com/mit-us/PRIME/_wiki/wikis/PRIME.wiki/4088/Dc
 # Datalog Output
 | Prime Dc | DcPrint |
 | -------- | ------- |
-| ![PrimeDc](images/prime_dc_output.png) | ![DcPrint](images/dcprint_output.png) |
+| ![PrimeDc][[images/prime_dc_output.png) | ![DcPrint](images/dcprint_output.png]]
 
 | **Date**       | **Version** | **Author**   | **Comments** |
 | -------------- | ----------- | ------------ | ------------ |

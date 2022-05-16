@@ -65,28 +65,28 @@ Test PTHGetSetGsdsDffTC PTHGetSetGsdsDff_tst
 
 ## Input JSON Example
 ### Single DFF to GSDS
-![Single DFF2GSDS](images/single_DFF2GSDS.jpg)
+![Single DFF2GSDS][[images/single_DFF2GSDS.jpg]]
 #### Ituff print
 ```
 0_tname_IP_CPU::PTH_DTS::PTHGetSetGsdsDff_DFF2GSDS_PREDTS
 0_strgval_-10
 ```
 ### Multiple DFF to GSDS
-![Multiple DFF2GSDS](images/multiple_DFF2GSDS.jpg)
+![Multiple DFF2GSDS][[images/multiple_DFF2GSDS.jpg]]
 #### Ituff print
 ```
 0_tname_IP_CPU::PTH_DTS::PTHGetSetGsdsDff_DFF2GSDS_TSDT0
 0_strgval_446|446|445|451|449|450|451|451|450|447|445|445|449|449|449|451|453|449|450|449|449|449|445|445|445|445|451|452|453|454|453|454|454|446|447|445
 ```
 ### Single GSDS to DFF
-![Single GSDS2DFF](images/single_GSDS2DFF.jpg)
+![Single GSDS2DFF][[images/single_GSDS2DFF.jpg]]
 #### Ituff print
 ```
 0_tname_IP_CPU::PTH_DTS::PTHGetSetGsdsDff_GSDS2DFF_PRETS
 0_strgval_99.8|dummy|1|1001|0x8
 ```
 ### Multiple GSDS to DFF
-![Multiple GSDS2DFF](images/multiple_GSDS2DFF.jpg)
+![Multiple GSDS2DFF][[images/multiple_GSDS2DFF.jpg]]
 #### Ituff print
 ```
 0_tname_IP_CPU::PTH_DTS::PTHGetSetGsdsDff_GSDS2DFF_TCSL0

@@ -18,7 +18,7 @@
 ## Configuration  
 
 ### TestProgram Overview  
-![TestProgram Flow](images/vminforwarding_tpflow1.png)
+![TestProgram Flow][[images/vminforwarding_tpflow1.png]]
 
 ----   
 ### TestProgram Instance details  

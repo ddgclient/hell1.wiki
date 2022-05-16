@@ -31,7 +31,7 @@ PreInstance = Class(PrintToConsole(Hello World) | PrinToConsole(Hola Mundo))
 Prime callbacks can be used in the TOS Gui shmoo using the "GuiCallback" dimension.  The "Value Template" argument should be Function(args1 args2 args3) format. Use \{var\} to specify values to shmoo.  
 
 Example:  
-![GuiCallbackShmooExample](images/tosshmoo_guicallback.bmp)
+![GuiCallbackShmooExample][[images/tosshmoo_guicallback.bmp]]
 
 Example (saved as json):  
 ```json
