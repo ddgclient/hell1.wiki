@@ -29,7 +29,7 @@
 
 ### TestProgram Overview  
 
-![TestProgram Flow](https://github.com/ddgclient/hell1.wiki.git/images/dierecovery_tpflow1.png)
+![TestProgram Flow](https://github.com/ddgclient/hell1.wiki.git/dierecovery_tpflow1.png)
 
 
 ### TestProgram Instance details  
