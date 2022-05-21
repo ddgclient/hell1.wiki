@@ -1,6 +1,8 @@
 Welcome to TGL Prime POC Wiki
 
 # Releases
+[hello-ddg7](hello-ddg7)
+
 [hello-ddg6](hello-ddg6)
 
 [hello-ddg5](hello-ddg5)
